@@ -1,0 +1,2 @@
+# XTC_Z10_CaremeOS3.0_DSU_TEST_IMG
+关于小天才z10刷入android13后DSU启动官方CaremeOS的移植测试
